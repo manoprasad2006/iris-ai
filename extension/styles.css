@@ -1,0 +1,72 @@
+/* IRIS-AI PREMIUM STYLES */
+.iris-ai-label {
+    position: absolute;
+    z-index: 10000;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* Premium Glassmorphism */
+    background: rgba(15, 15, 15, 0.7);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    color: #fff;
+    
+    /* Animation */
+    animation: irisSlideIn 0.4s ease-out;
+}
+
+@keyframes irisSlideIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.iris-ai-label-loading {
+    border-color: rgba(255, 255, 255, 0.2);
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.iris-ai-label-loading::after {
+    content: '';
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-left: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: irisSpin 0.8s linear infinite;
+}
+
+@keyframes irisSpin {
+    to { transform: rotate(360deg); }
+}
+
+.iris-ai-label-ai {
+    background: rgba(255, 50, 50, 0.25);
+    border: 1px solid rgba(255, 100, 100, 0.4);
+    color: #ff9999;
+    text-shadow: 0 0 8px rgba(255, 0, 0, 0.5);
+}
+
+.iris-ai-label-real {
+    background: rgba(50, 255, 150, 0.2);
+    border: 1px solid rgba(100, 255, 180, 0.4);
+    color: #aaffdd;
+    text-shadow: 0 0 8px rgba(0, 255, 100, 0.4);
+}
+
+.iris-ai-label-uncertain {
+    background: rgba(150, 150, 150, 0.2);
+    border: 1px solid rgba(200, 200, 200, 0.4);
+    color: #eeeeee;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.2);
+}

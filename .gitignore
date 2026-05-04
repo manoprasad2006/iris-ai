@@ -1,0 +1,19 @@
+# Virtual environments
+env/
+venv/
+.env
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Large models and data files
+*.onnx
+*.pth
+*.npy
+*.pt
+*.bin
+*.h5
+hf_model/
+AI-CLASS/
